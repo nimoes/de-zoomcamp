@@ -1,5 +1,25 @@
 *.parquet
 
+# Terraform sensitive files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# GCP credentials (NEVER commit these!)
+*credentials*.json
+*-key.json
+de-zoomcamp-*.json
+gcs.json
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

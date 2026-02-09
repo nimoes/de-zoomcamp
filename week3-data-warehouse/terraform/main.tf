@@ -87,8 +87,6 @@ resource "google_storage_bucket" "data_lake" {
 #   - Creates dataset named: week3_taxi_data
 #   - Sets location to match bucket (required for external tables)
 #   - Auto-expires tables after 30 days (2592000000 ms = 30 days)
-# SECURITY ANALOGY: Like creating a Splunk index to store normalized logs.
-#                   The index (dataset) organizes where tables live.
 # DATA ENGINEERING: Dataset = namespace for tables, like a schema in PostgreSQL
 # ==============================================================================
 resource "google_bigquery_dataset" "homework" {
@@ -111,8 +109,6 @@ resource "google_bigquery_dataset" "homework" {
 #   - Shows bucket name (needed for Python upload script)
 #   - Shows bucket URL (for gsutil commands)
 #   - Shows BigQuery dataset ID (for creating tables)
-# SECURITY ANALOGY: Like printing API endpoint URLs after deploying a service:
-#                   "Your GuardDuty findings are at https://..."
 # USAGE: After "terraform apply", copy the gcs_bucket_name output and paste
 #        it into the Python upload script (BUCKET_NAME variable)
 # ==============================================================================
